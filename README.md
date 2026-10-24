@@ -1,4 +1,4 @@
-Hi, I'm Susanta Gautam — CS student in Nepal, heading to Korea for a Bachelor's in Computer Science.
+Hi, I'm Susanta Gautam — CS student in Nepal, heading to Korea for a Bachelor's in Computer Science with IELTS overall 7.
 
 Currently: building security fundamentals (PortSwigger Academy), Python, and Korean (TOPIK 1 target by March).
 

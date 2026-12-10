@@ -1,6 +1,6 @@
 Hi, I'm Susanta Gautam — CS student in Nepal, heading to US for a Bachelor's in Computer Science with IELTS overall 7.
 
-Currently: building security fundamentals (PortSwigger Academy), Python.
+Currently: building security fundamentals (PortSwigger Academy), Python, assembly.
 
 Building: small security tooling, one project every 4–6 weeks.
 

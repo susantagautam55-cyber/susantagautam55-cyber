@@ -1,6 +1,6 @@
 # Susanta Gautam
 
-Computer Science student from Nepal building full-stack software and a foundation in cybersecurity. I am preparing for a US bachelor\x27s degree and working toward the OSCP as a long-term goal.
+Computer Science student from Nepal building full-stack software and a foundation in cybersecurity. I am preparing for undergraduate studies in the US and working toward the OSCP as a long-term goal.
 
 ## Currently building
 
